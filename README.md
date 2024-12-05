@@ -57,3 +57,4 @@ graph_rag.py -> main script to run the Graph RAG Q&A.
 Results using Llama3-8B model:
 
 ![result](./files/graph_rag_result.png)
+
